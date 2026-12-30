@@ -18,6 +18,7 @@ lotr + silmarillion, <ins>po yun (BTtC)</ins>, <ins>rick & morty</ins>, sk8 (�
 
 — More listed on [interests](https://grey-pt.straw.page/interests) section  
 — Leave a [drawing](https://grey-pt.straw.page/drawing) on this section ଘ(*. .) ੈ✩‧₊
+— My Playlist: [youtube](https://grey-pt.straw.page/interests) / [spotify](https://grey-pt.straw.page/interests)  
 
 ══════════════════════════════════════════ ❀•°❀°•❀ ══
 
