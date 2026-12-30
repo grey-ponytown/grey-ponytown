@@ -17,7 +17,7 @@ I can be anxious with new interactions. It's nothing personal! Please int >:3
 lotr + silmarillion, <ins>po yun (BTtC)</ins>, <ins>rick & morty</ins>, sk8 (🍵🌸🍡), spiritpact, SVSSS (<ins>moshang</ins>), uraboku
 
 — More listed on [interests](https://grey-pt.straw.page/interests) section  
-— Leave a [drawing](https://grey-pt.straw.page/drawing) on this section ଘ(*. .) ੈ✩‧₊
+— Leave a [drawing](https://grey-pt.straw.page/drawing) on this section ଘ(*. .) ੈ✩‧₊  
 — My Playlist: [youtube](https://grey-pt.straw.page/interests) / [spotify](https://grey-pt.straw.page/interests)  
 
 ══════════════════════════════════════════ ❀•°❀°•❀ ══
